@@ -1,6 +1,6 @@
 CompileFlags:
   Add:
-    - -Iinclude
+    - -I/home/axel/raylib-projects/dotfile-game/include
     - -std=c11
     - -Wall
     - -Wextra
